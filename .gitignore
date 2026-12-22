@@ -1,4 +1,20 @@
-.venv/
+# Never commit these files!
+.env
+*.env
+secrets.txt
+credentials.json
+
+# Python
 __pycache__/
-*.pyc
-.idea/git
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
